@@ -140,8 +140,9 @@ Ward is quiet and often reserved, tending to prefer the company of spirits and t
 > |---|---|
 > | Primary | Common Trade Tongue |
 > | Native | Nevarran |
-> |  | ~~Elvhen (*Ancient - Spirit*)~~ |
-> | Known | Elvhen (*Ancient - Spirit*) — *Post-Elvhen Origin Reveal* |
+> |  | Elvhen (*Ancient - Spirit*) |
+> | Known | Elvhen (*Ancient*) — *Learned from Knowledge* |
+> |  | Elvhen (*Ancient - Spirit*) — *Post-Elvhen Origin Reveal* |
 >
 > **Social Standings & Affiliations**
 >
